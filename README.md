@@ -8,7 +8,7 @@ I help businesses strengthen their online presence through strategic SEO and mod
 
 📍 Bahawalpur, Pakistan
 🌐 Portfolio: [saififriends4ever-cell.github.io](https://saififriends4ever-cell.github.io/)
-💼 LinkedIn: [Muhammad Saif](https://linkedin.com/in/muhammad-saif-4504b7364/)
+💼 LinkedIn: [Muhammad Saif](https://linkedin.com/in/iammaliksaif2/)
 
 ---
 
@@ -63,7 +63,7 @@ Personal projects demonstrating SEO expertise combined with front-end developmen
 - 📧 Email: [saififriendsforever@gmail.com](mailto:saififriendsforever@gmail.com)
 - 💬 WhatsApp: [+92 319 6947987](https://wa.me/923196947987)
 - 📞 Phone: [+92 319 6947987](tel:+923196947987)
-- 💼 LinkedIn: [linkedin.com/in/muhammad-saif-4504b7364](https://linkedin.com/in/muhammad-saif-4504b7364/)
+- 💼 LinkedIn: [linkedin.com/in/iammaliksaif2](https://linkedin.com/in/iammaliksaif2/)
 - 🌐 Portfolio: [saififriends4ever-cell.github.io](https://saififriends4ever-cell.github.io/)
 
 ---
