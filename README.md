@@ -23,6 +23,7 @@ I help businesses strengthen their online presence through strategic SEO and mod
 - Google Search Console
 - Backlink Building
 - Local SEO
+- Digital Marketing
 
 ## 💻 Development Skills
 
@@ -55,6 +56,9 @@ Personal projects demonstrating SEO expertise combined with front-end developmen
 - ✅ **[Interactive SEO Audit Checklist](https://iammaliksaif2.github.io/projects/seo-audit-checklist.html)** — 38 checks across technical, on-page, content, off-page, and local SEO, with progress tracking, print, and a downloadable summary.
 - 🏷️ **[SEO Meta Tag Generator](https://iammaliksaif2.github.io/projects/meta-tag-generator.html)** — Generate title, meta, Open Graph, and Twitter tags with live Google/social previews, character counters, and copy-ready HTML.
 - 🎯 **[Keyword & Content Brief Planner](https://iammaliksaif2.github.io/projects/keyword-content-planner.html)** — Classify search intent and generate a content brief with H1/H2 outline, title/meta drafts, internal-linking suggestions, and FAQ ideas.
+- **[Robots.txt Generator & Tester](https://iammaliksaif2.github.io/projects/robots-txt-generator.html)**
+- **[XML Sitemap Generator & Validator](https://iammaliksaif2.github.io/projects/xml-sitemap-generator.html)**
+- **[Schema Markup Generator](https://iammaliksaif2.github.io/projects/schema-markup-generator.html)**
 
 *Built with HTML5, CSS3, and vanilla JavaScript. Source code: [iammaliksaif2.github.io repository](https://github.com/iammaliksaif2/iammaliksaif2.github.io)*
 
